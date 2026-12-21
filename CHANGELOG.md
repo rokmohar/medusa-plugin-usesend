@@ -6,6 +6,14 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-21
+
+### Changed
+
+- Requires Medusa 2.25 or newer: peer dependencies `@medusajs/admin-sdk`, `@medusajs/framework`, `@medusajs/js-sdk` and
+  `@medusajs/medusa` move to `^2.25.0`, the version the plugin is built and tested against. On Medusa 2.23 or 2.24,
+  stay on 2.3.1.
+
 ## [2.3.1] - 2026-12-21
 
 ### Changed

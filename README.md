@@ -48,7 +48,8 @@ called Unsend. Write your emails as React components, and the plugin renders and
 
 | Plugin                                    | Medusa          |
 | ----------------------------------------- | --------------- |
-| `@rokmohar/medusa-plugin-usesend` 2.3.x   | 2.23 or newer   |
+| `@rokmohar/medusa-plugin-usesend` 2.4.x   | 2.25 or newer   |
+| `@rokmohar/medusa-plugin-usesend` 2.3.x   | 2.23 – 2.24     |
 | `@rokmohar/medusa-plugin-usesend` 2.0–2.2 | 2.22            |
 | `@rokmohar/medusa-plugin-unsend` 1.1.x    | 2.19 – 2.21     |
 | `@rokmohar/medusa-plugin-unsend` 1.0.8    | 2.4 – 2.18      |
