@@ -6,6 +6,14 @@ All notable changes to this project are documented in this file. The format is b
 
 ## [Unreleased]
 
+## [2.3.1] - 2026-12-21
+
+### Changed
+
+- Built and tested against Medusa 2.25.1; peer dependencies stay `^2.23.0`.
+- `@react-email/render` 2.3.2, and development dependencies updated to their latest versions compatible with Medusa
+  2.25.
+
 ## [2.3.0] - 2026-11-24
 
 ### Changed
